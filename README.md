@@ -34,7 +34,7 @@ The projects below are selected personal work. Projects with private source code
 | [**Nerkhesh**](https://matinshahabadi.ir/projects/nerkhesh/) · [Live application](https://nerkhesh.ir) | Next.js · TypeScript · Python · FastAPI · Redis · PostgreSQL | Persian-first market-data application for Iranian gold, coins, and currencies, with historical views, calculators, watchlists, and source-aware data freshness. Source code is private. |
 | [**TrustHost Telegram Bot**](https://github.com/power0matin/trusthost-telegram-bot) | Python · aiogram · SQLAlchemy | Bilingual Telegram interface for VPS account management, integrated with the official TrustHost Customer API. Includes automated tests for API, service, bot-flow, and security behavior. |
 | [**Iran Provinces**](https://github.com/power0matin/iran-provinces) · [Live demo](https://power0matin.github.io/iran-provinces/) | JavaScript · Leaflet | Bilingual interactive map and directory of Iran's provinces, with search, province pages, and responsive layouts. |
-| [**Kuma Monitoring Reporter**](https://github.com/power0matin/kuma-monitoring-reporter) | Python · Uptime Kuma · Telegram | Collects monitoring metrics and sends configurable status reports and notifications through Telegram. |
+| [**ModuQR — QR Code Generator**](https://github.com/power0matin/qr-code-generator) | Next.js · React · TypeScript · SVG | QR code studio for creating and styling codes, scanning images, checking scan safety, and saving designs locally in the browser. |
 
 Other work includes [Linux Package Source Manager](https://github.com/power0matin/linux-package-source-manager), a Linux utility for package-source configuration and diagnostics.
 
